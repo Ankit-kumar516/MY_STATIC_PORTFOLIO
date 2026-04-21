@@ -1,0 +1,28 @@
+:root {
+  --bg: #f3f5f7;
+  --text: #1c2430;
+  --muted: #5f6b7a;
+  --accent: #0b6cf0;
+  --border: #d7dde5;
+  --hero-bg: linear-gradient(135deg, #eaf2ff, #f7fbff);
+  --card-bg: #ffffff;
+  --pill-bg: #edf4ff;
+  --project-bg: #f9fbfd;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
